@@ -1,0 +1,17 @@
+name: ItemSkins
+version: '${version}'
+main: net.mx1d.itemskins.ItemSkins
+api-version: '26.3'
+author: MX1D
+description: Give items a different look with a menu or a command
+permissions:
+  itemskins.use:
+    description: Open the skin menu
+    default: true
+  itemskins.skin.*:
+    description: Use every skin from the default config
+    default: op
+    children:
+      itemskins.skin.fiery: true
+      itemskins.skin.icy: true
+      itemskins.skin.void: true

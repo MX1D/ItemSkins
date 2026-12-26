@@ -1,0 +1,82 @@
+# skins are grouped by the item they fit on
+#   model         item model from your resource pack
+#   permission    needed to use the skin, leave it out to let everyone use it
+#   command       optional, puts the skin on the item in your hand. skins for
+#                 different items can share one
+skins:
+  diamond_pickaxe:
+    fiery:
+      model: "itemskins:fiery_pickaxe"
+      permission: "itemskins.skin.fiery"
+      display_name: "<gradient:#ffd23f:#e8371e>Fiery Pickaxe"
+      lore:
+        - "<gray>A pickaxe engulfed in flames"
+        - "<gray>Perfect for mining in the Nether"
+      command: "ignite"
+    icy:
+      model: "itemskins:icy_pickaxe"
+      permission: "itemskins.skin.icy"
+      display_name: "<gradient:#e6fbff:#4aa8e0>Icy Pickaxe"
+      lore:
+        - "<gray>A pickaxe as cold as ice"
+        - "<gray>Ideal for mining in frozen biomes"
+      command: "freeze"
+    void:
+      model: "itemskins:void_pickaxe"
+      permission: "itemskins.skin.void"
+      display_name: "<gradient:#d59bff:#5a1fa8>Void Pickaxe"
+      lore:
+        - "<gray>Mined out of the bottom of the End"
+
+  diamond_sword:
+    fiery:
+      model: "itemskins:fiery_sword"
+      permission: "itemskins.skin.fiery"
+      display_name: "<gradient:#ffd23f:#e8371e>Fiery Sword"
+      lore:
+        - "<gray>Still hot from the forge"
+      command: "ignite"
+    icy:
+      model: "itemskins:icy_sword"
+      permission: "itemskins.skin.icy"
+      display_name: "<gradient:#e6fbff:#4aa8e0>Icy Sword"
+      lore:
+        - "<gray>Never melts, not even in the Nether"
+      command: "freeze"
+    void:
+      model: "itemskins:void_sword"
+      permission: "itemskins.skin.void"
+      display_name: "<gradient:#d59bff:#5a1fa8>Void Sword"
+      lore:
+        - "<gray>Looks back when you stare at it"
+
+gui:
+  # rows of skins between the borders, 1 to 4
+  rows: 3
+  title: "<dark_gray>Item Skins"
+  # added below the lore
+  locked: "<red>You don't have this skin"
+  selected: "<green>Selected"
+  next_page:
+    material: ARROW
+    display_name: "<gray>Next Page"
+    lore:
+      - "<gray>Click to go to the next page"
+  previous_page:
+    material: ARROW
+    display_name: "<gray>Previous Page"
+    lore:
+      - "<gray>Click to go to the previous page"
+  unskin:
+    material: BARRIER
+    display_name: "<red>Remove Skin"
+    lore:
+      - "<gray>Click to remove the current skin"
+
+messages:
+  no_permission: "<red>You don't have permission to use this skin."
+  skin_applied: "<green>Skin <skin> applied successfully!"
+  skin_removed: "<green>Skin removed successfully!"
+  no_item: "<red>You must be holding an item to use this command."
+  no_skins: "<red>There are no skins available for this item."
+  skin_does_not_exist: "<red>This skin does not fit on that item."
